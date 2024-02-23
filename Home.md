@@ -65,4 +65,6 @@ Heroes of Might and Magic III [Video](https://twitter.com/JayHadHope/status/1760
 
 Starcraft [Video Part 1](https://twitter.com/JayHadHope/status/1760199544921289047) [Video Part 2](https://twitter.com/JayHadHope/status/1760196459578679343)
 
-Klik N Play and Red Alert work too! (with the THIPX32 dll fix from C&C gold)
+Klik N Play
+
+Red Alert works too! (with the THIPX32 dll fix from [C&C gold](https://cncnz.com/features/technical-support-help-guides/command-conquer-gold-edition-windows-xp-fix/))
