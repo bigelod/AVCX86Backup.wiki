@@ -34,7 +34,7 @@ You will need to have developer access turned on in the headset and be able to u
 
 Download TestPassthroughx86.apk from the [Releases page](https://github.com/bigelod/AVCX86Backup/releases).
 
-Use adb _or SideQuestVR_ to install it.
+Use adb _or [SideQuestVR](https://sidequestvr.com/)_ to install it.
 
 You should transfer your disk image into the files folder of the apk (/sdcard/Android/data/com.AnjinGames.PassthroughTestx86/files/)
 
