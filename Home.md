@@ -20,9 +20,9 @@ Use Qemu Desktop to boot qemu from the windowsxp install CD-ROM iso image: Save 
 
 `qemu-system-x86_64 -localtime -cpu coreduo -m 512 -accel tcg -hda winxp.img -cdrom winxp_iso_name.iso -boot d -enable-kvm -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`
 
-**NOTE:** I had to run this instead:
+**NOTE:** I had to run this instead in PowerShell with all the files in the same QEMU directory:
 
-`qemu-system-x86_64.exe -cpu coreduo -m 512 -drive file=winxp.img,format=raw,index=0,media=disk -cdrom winxp.iso -boot d -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`
+`.\qemu-system-x86_64.exe -cpu coreduo -m 512 -drive file=winxp.img,format=raw,index=0,media=disk -cdrom winxp.iso -boot d -device cirrus-vga,vgamem_mb=8 -net nic,model=rtl8139 -net user`
 
 You can use the default answers to complete the install. This will create a disk image with WindowsXP installed,
 
